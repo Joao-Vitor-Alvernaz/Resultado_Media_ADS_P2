@@ -1,0 +1,14 @@
+C:\Users\Vitor\Desktop\Programacao_Visual\ResultadoMedia\bin\Debug\ResultadoMedia.exe.config
+C:\Users\Vitor\Desktop\Programacao_Visual\ResultadoMedia\bin\Debug\ResultadoMedia.exe
+C:\Users\Vitor\Desktop\Programacao_Visual\ResultadoMedia\bin\Debug\ResultadoMedia.pdb
+C:\Users\Vitor\Desktop\Programacao_Visual\ResultadoMedia\obj\Debug\ResultadoMedia.csproj.AssemblyReference.cache
+C:\Users\Vitor\Desktop\Programacao_Visual\ResultadoMedia\obj\Debug\ResultadoMedia.Form1.resources
+C:\Users\Vitor\Desktop\Programacao_Visual\ResultadoMedia\obj\Debug\ResultadoMedia.Properties.Resources.resources
+C:\Users\Vitor\Desktop\Programacao_Visual\ResultadoMedia\obj\Debug\ResultadoMedia.csproj.GenerateResource.cache
+C:\Users\Vitor\Desktop\Programacao_Visual\ResultadoMedia\obj\Debug\ResultadoMedia.csproj.CoreCompileInputs.cache
+C:\Users\Vitor\Desktop\Programacao_Visual\ResultadoMedia\obj\Debug\ResultadoMedia.exe
+C:\Users\Vitor\Desktop\Programacao_Visual\ResultadoMedia\obj\Debug\ResultadoMedia.pdb
+C:\Users\Vitor\Desktop\Programacao_Visual\ResultadoMedia\obj\Debug\ResultadoMedia.exe.config
+C:\Users\Vitor\Desktop\Programacao_Visual\ResultadoMedia\obj\Debug\ResultadoMedia.Forms.FormNotaMinimaExame.resources
+C:\Users\Vitor\Desktop\Programacao_Visual\ResultadoMedia\obj\Debug\ResultadoMedia.Forms.FormSimularMedia.resources
+C:\Users\Vitor\Desktop\Programacao_Visual\ResultadoMedia\obj\Debug\ResultadoMedia.Forms.FormVerificarMediaExameFinal.resources
